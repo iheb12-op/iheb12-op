@@ -66,11 +66,11 @@ My goal is to become a skilled **Network & Cybersecurity Engineer**, continuousl
 
 ---
 
-## 🔬 Featured Projects
+## 🚀 Featured Projects
 
-### 📡 5G-IDS — AI-Based Intrusion Detection System
+### 📡 [5G-IDS — AI-Based Intrusion Detection System](https://github.com/iheb12-op/5g-ids)
 
-A practical 5G network security project combining network simulation and machine learning for anomaly detection.
+A practical 5G network security project integrating network simulation and machine learning for anomaly detection.
 
 - Open5GS 5G Core
 - UERANSIM (gNB & UE Simulation)
@@ -78,23 +78,47 @@ A practical 5G network security project combining network simulation and machine
 - Network Traffic Analysis
 - Real-Time Attack Detection
 
-🔗 **Repository:** [5G-IDS](https://github.com/iheb12-op/5g-ids)
+**Tech Stack:** Python | Open5GS | UERANSIM | Machine Learning
 
-### 🌐 Enterprise Network & SOC Lab
+---
+
+### 🛡️ [Enterprise SOC Lab](https://github.com/iheb12-op/Enterprise-SOC-Lab)
 
 An enterprise-style virtual networking and security environment.
 
 - EVE-NG Network Simulation
 - FortiGate Firewall
 - Cisco Switching & VLAN Segmentation
-- Network Monitoring
-- Security Testing
+- Network Security & Monitoring
 
-### 🔍 Network Analyzer
-
-A network analysis project focused on monitoring and analyzing network traffic.
+**Tech Stack:** EVE-NG | FortiGate | Cisco | Networking
 
 ---
+
+### 🔍 [Java-NIDS](https://github.com/iheb12-op/Java-NIDS)
+
+A Network Intrusion Detection System project developed using Java.
+
+**Repository:** [View Project](https://github.com/iheb12-op/Java-NIDS)
+
+---
+
+### 🌐 [NetWatch](https://github.com/iheb12-op/NetWatch)
+
+A networking project focused on network-related technologies.
+
+**Repository:** [View Project](https://github.com/iheb12-op/NetWatch)
+
+---
+
+### 📚 More Projects
+
+- [Portfolio](https://github.com/iheb12-op/portfolio)
+- [Phishing Email Detector](https://github.com/iheb12-op/phishing-email-detector)
+- [Couverture Fibre et 5G](https://github.com/iheb12-op/Couverture-Fibre-et-5G)
+- [Reservation App](https://github.com/iheb12-op/reservation_app)
+
+
 
 
 ## 🛠️ Technologies & Tools
