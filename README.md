@@ -153,5 +153,27 @@ A networking project focused on network-related technologies.
 </p>
 
 
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=iheb12-op&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"
+    height="180"
+    alt="GitHub Statistics"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=iheb12-op&layout=compact&theme=tokyonight&hide_border=true"
+    height="180"
+    alt="Top Languages"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com?user=iheb12-op&theme=tokyonight&hide_border=true"
+    alt="GitHub Streak"
+  />
+</p>
+
 
 
