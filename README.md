@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="github-banner.png" width="100%" />
+  <img src="./iheb_github_banner.png" width="100%" alt="Iheb Abbes - Network & Cybersecurity" />
 </p>
 # 👋 Hi, I'm Iheb
 
