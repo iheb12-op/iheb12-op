@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="github-banner.png" width="100%" />
+</p>
 # 👋 Hi, I'm Iheb
 
 ### Telecommunications & Embedded Systems Engineering Student | Network & Cybersecurity Enthusiast
