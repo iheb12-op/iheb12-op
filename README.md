@@ -1,14 +1,16 @@
 <p align="center">
   <img src="./iheb_github_banner.png" width="100%" alt="Iheb Abbes - Network & Cybersecurity" />
 </p>
-# 👋 Hi, I'm Iheb
-<p align="center">
+<h1 align="center">👋 Hi, I'm Iheb</h1><p align="center">
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Network+Engineering+Enthusiast;Cybersecurity+%7C+SOC+Learner;Linux+%7C+Docker+%7C+DevOps;Building+Real-World+Projects" alt="Typing SVG" />
   </a>
 </p>
-### Telecommunications & Embedded Systems Engineering Student | Network & Cybersecurity Enthusiast
-
+<h3 align="center">
+  Telecommunications & Embedded Systems Engineering Student
+  <br>
+  Network & Cybersecurity Enthusiast
+</h3>
 🎓 2nd-Year Engineering Student at **ENISo – National Engineering School of Sousse, Tunisia**.
 
 I'm passionate about **Computer Networks, Cybersecurity, Network Infrastructure, and IT Systems**. I enjoy building practical labs, experimenting with security technologies, and developing solutions that combine networking and cybersecurity.
