@@ -11,8 +11,10 @@
   <br>
   Network & Cybersecurity Enthusiast
 </h3>
-🎓 2nd-Year Engineering Student at **ENISo – National Engineering School of Sousse, Tunisia**.
-
+<p align="center">
+  🎓 2nd-Year Engineering Student at
+  <strong>ENISo – National Engineering School of Sousse, Tunisia.</strong>
+</p>
 I'm passionate about **Computer Networks, Cybersecurity, Network Infrastructure, and IT Systems**. I enjoy building practical labs, experimenting with security technologies, and developing solutions that combine networking and cybersecurity.
 
 My goal is to become a skilled **Network & Cybersecurity Engineer**, continuously learning and working on real-world technical projects.
@@ -94,36 +96,38 @@ A network analysis project focused on monitoring and analyzing network traffic.
 
 ---
 
-## 💻 Technologies & Tools
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=python,bash,linux,docker,git,github,vscode,ubuntu](https://skillicons.dev/icons?i=python,bash,linux,docker,git,github,vscode,ubuntu)" /> \</p>
+## 🛠️ Technologies & Tools
 
-**Networking & Security:** Cisco | FortiGate | EVE-NG | Suricata | Open5GS | Wireshark
+### 🌐 Networking & Cybersecurity
 
----
+<p align="left">
+  <img src="https://img.shields.io/badge/Cisco-049FD9?style=for-the-badge&logo=cisco&logoColor=white" />
+  <img src="https://img.shields.io/badge/Fortinet-EE3124?style=for-the-badge&logo=fortinet&logoColor=white" />
+  <img src="https://img.shields.io/badge/EVE--NG-1677C8?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
+  <img src="https://img.shields.io/badge/Suricata-EF5423?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Open5GS-00599C?style=for-the-badge" />
+</p>
 
-## 📊 GitHub Statistics
+### 🐧 Systems & DevOps
 
-\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=iheb12-op&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=iheb12-op\&show_icons=true\&theme=tokyonight\&hide_border=true)" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=iheb12-op&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=iheb12-op\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=linux,ubuntu,docker,git,github,vscode" />
+</p>
 
----
+### 💻 Programming & Development
 
-## 🎯 Current Goals
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,bash" />
+</p>
 
-- Deepen my knowledge of Network Engineering.
-- Develop practical SOC and Blue Team skills.
-- Improve my Linux and Docker expertise.
-- Explore Cloud & DevOps technologies.
-- Build real-world cybersecurity projects.
+### 🧰 Virtualization
 
----
+<p align="left">
+  <img src="https://img.shields.io/badge/VMware-607078?style=for-the-badge&logo=vmware&logoColor=white" />
+</p>
 
-## 🤝 Let's Connect
 
-I'm open to learning opportunities, technical collaborations, internships, and professional opportunities in networking and cybersecurity.
 
-📌 **GitHub:** [@iheb12-op](https://github.com/iheb12-op)
 
----
-
-\<p align="center">   \<i>"Build. Learn. Break. Secure. Repeat."\</i> \</p>
