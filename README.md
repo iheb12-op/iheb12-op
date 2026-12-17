@@ -141,7 +141,6 @@ Academic team project. **My contribution: Module 2 — Packet Viewer**, focused 
 | Project | Description | Repository |
 |---|---|---|
 | **J-NIDS** | Java-based network IDS with packet capture, detection of port scans, SYN floods and ARP spoofing, plus a SOC-style dashboard. | [View](https://github.com/iheb12-op/Java-NIDS) |
-| **LogLens** | Linux log explorer with search, filtering, statistics, and basic incident detection for SSH brute-force and sudo events. | [View](https://github.com/iheb12-op/Loglens) |
 | **Wi-Fi Network Scanner** | Defensive Wi-Fi discovery and analysis tool with filtering, statistics, and CSV/JSON export. | [View](https://github.com/iheb12-op/wifi-network-scanner) |
 | **NetWatch** | Java NOC dashboard for host availability checks, TCP monitoring, incident history, and notifications. | [View](https://github.com/iheb12-op/NetWatch) |
 | **Fibre & 5G Coverage** | Eligibility-checking project combining a React/Vite web application and a Java console version. | [View](https://github.com/iheb12-op/Couverture-Fibre-et-5G) |
