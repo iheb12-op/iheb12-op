@@ -46,30 +46,19 @@ My goal is to grow into a **Network & Cybersecurity Engineer**, while continuous
 
 ### Networking & Infrastructure
 
-\<img src="[https://img.shields.io/badge/Computer_Networks-0B1F33?style=flat-square&logo=cisco&logoColor=00C2FF](https://img.shields.io/badge/Computer_Networks-0B1F33?style=flat-square\&logo=cisco\&logoColor=00C2FF)"/>
-\<img src="[https://img.shields.io/badge/EVE--NG-0B1F33?style=flat-square&logoColor=00C2FF](https://img.shields.io/badge/EVE--NG-0B1F33?style=flat-square\&logoColor=00C2FF)"/>
-\<img src="[https://img.shields.io/badge/FortiGate-0B1F33?style=flat-square&logo=fortinet&logoColor=00C2FF](https://img.shields.io/badge/FortiGate-0B1F33?style=flat-square\&logo=fortinet\&logoColor=00C2FF)"/>
-\<img src="[https://img.shields.io/badge/Network_Security-0B1F33?style=flat-square&logo=wireshark&logoColor=00C2FF](https://img.shields.io/badge/Network_Security-0B1F33?style=flat-square\&logo=wireshark\&logoColor=00C2FF)"/>
+\<img src="[https://img.shields.io/badge/Computer_Networks-0B1F33?style=flat-square&logo=cisco&logoColor=00C2FF](https://img.shields.io/badge/Computer_Networks-0B1F33?style=flat-square\&logo=cisco\&logoColor=00C2FF)"/> \<img src="[https://img.shields.io/badge/EVE--NG-0B1F33?style=flat-square&logoColor=00C2FF](https://img.shields.io/badge/EVE--NG-0B1F33?style=flat-square\&logoColor=00C2FF)"/> \<img src="[https://img.shields.io/badge/FortiGate-0B1F33?style=flat-square&logo=fortinet&logoColor=00C2FF](https://img.shields.io/badge/FortiGate-0B1F33?style=flat-square\&logo=fortinet\&logoColor=00C2FF)"/> \<img src="[https://img.shields.io/badge/Network_Security-0B1F33?style=flat-square&logo=wireshark&logoColor=00C2FF](https://img.shields.io/badge/Network_Security-0B1F33?style=flat-square\&logo=wireshark\&logoColor=00C2FF)"/>
 
 ### Cybersecurity & Detection
 
-\<img src="[https://img.shields.io/badge/IDS%20%2F%20NIDS-0B1F33?style=flat-square&logo=securityscorecard&logoColor=00C2FF](https://img.shields.io/badge/IDS%20%2F%20NIDS-0B1F33?style=flat-square\&logo=securityscorecard\&logoColor=00C2FF)"/>
-\<img src="[https://img.shields.io/badge/Suricata-0B1F33?style=flat-square&logoColor=00C2FF](https://img.shields.io/badge/Suricata-0B1F33?style=flat-square\&logoColor=00C2FF)"/>
-\<img src="[https://img.shields.io/badge/Traffic_Analysis-0B1F33?style=flat-square&logoColor=00C2FF](https://img.shields.io/badge/Traffic_Analysis-0B1F33?style=flat-square\&logoColor=00C2FF)"/>
-\<img src="[https://img.shields.io/badge/Security_Monitoring-0B1F33?style=flat-square&logoColor=00C2FF](https://img.shields.io/badge/Security_Monitoring-0B1F33?style=flat-square\&logoColor=00C2FF)"/>
+\<img src="[https://img.shields.io/badge/IDS%20%2F%20NIDS-0B1F33?style=flat-square&logo=securityscorecard&logoColor=00C2FF](https://img.shields.io/badge/IDS%20%2F%20NIDS-0B1F33?style=flat-square\&logo=securityscorecard\&logoColor=00C2FF)"/> \<img src="[https://img.shields.io/badge/Suricata-0B1F33?style=flat-square&logoColor=00C2FF](https://img.shields.io/badge/Suricata-0B1F33?style=flat-square\&logoColor=00C2FF)"/> \<img src="[https://img.shields.io/badge/Traffic_Analysis-0B1F33?style=flat-square&logoColor=00C2FF](https://img.shields.io/badge/Traffic_Analysis-0B1F33?style=flat-square\&logoColor=00C2FF)"/> \<img src="[https://img.shields.io/badge/Security_Monitoring-0B1F33?style=flat-square&logoColor=00C2FF](https://img.shields.io/badge/Security_Monitoring-0B1F33?style=flat-square\&logoColor=00C2FF)"/>
 
 ### Systems & Development
 
-\<img src="[https://img.shields.io/badge/Linux-0B1F33?style=flat-square&logo=linux&logoColor=FCC624](https://img.shields.io/badge/Linux-0B1F33?style=flat-square\&logo=linux\&logoColor=FCC624)"/>
-\<img src="[https://img.shields.io/badge/Docker-0B1F33?style=flat-square&logo=docker&logoColor=2496ED](https://img.shields.io/badge/Docker-0B1F33?style=flat-square\&logo=docker\&logoColor=2496ED)"/>
-\<img src="[https://img.shields.io/badge/Python-0B1F33?style=flat-square&logo=python&logoColor=3776AB](https://img.shields.io/badge/Python-0B1F33?style=flat-square\&logo=python\&logoColor=3776AB)"/>
-\<img src="[https://img.shields.io/badge/Git-0B1F33?style=flat-square&logo=git&logoColor=F05032](https://img.shields.io/badge/Git-0B1F33?style=flat-square\&logo=git\&logoColor=F05032)"/>
+\<img src="[https://img.shields.io/badge/Linux-0B1F33?style=flat-square&logo=linux&logoColor=FCC624](https://img.shields.io/badge/Linux-0B1F33?style=flat-square\&logo=linux\&logoColor=FCC624)"/> \<img src="[https://img.shields.io/badge/Docker-0B1F33?style=flat-square&logo=docker&logoColor=2496ED](https://img.shields.io/badge/Docker-0B1F33?style=flat-square\&logo=docker\&logoColor=2496ED)"/> \<img src="[https://img.shields.io/badge/Python-0B1F33?style=flat-square&logo=python&logoColor=3776AB](https://img.shields.io/badge/Python-0B1F33?style=flat-square\&logo=python\&logoColor=3776AB)"/> \<img src="[https://img.shields.io/badge/Git-0B1F33?style=flat-square&logo=git&logoColor=F05032](https://img.shields.io/badge/Git-0B1F33?style=flat-square\&logo=git\&logoColor=F05032)"/>
 
 ### Telecommunications
 
-\<img src="[https://img.shields.io/badge/5G_Networks-0B1F33?style=flat-square&logoColor=00C2FF](https://img.shields.io/badge/5G_Networks-0B1F33?style=flat-square\&logoColor=00C2FF)"/>
-\<img src="[https://img.shields.io/badge/Open5GS-0B1F33?style=flat-square&logoColor=00C2FF](https://img.shields.io/badge/Open5GS-0B1F33?style=flat-square\&logoColor=00C2FF)"/>
-\<img src="[https://img.shields.io/badge/UERANSIM-0B1F33?style=flat-square&logoColor=00C2FF](https://img.shields.io/badge/UERANSIM-0B1F33?style=flat-square\&logoColor=00C2FF)"/>
+\<img src="[https://img.shields.io/badge/5G_Networks-0B1F33?style=flat-square&logoColor=00C2FF](https://img.shields.io/badge/5G_Networks-0B1F33?style=flat-square\&logoColor=00C2FF)"/> \<img src="[https://img.shields.io/badge/Open5GS-0B1F33?style=flat-square&logoColor=00C2FF](https://img.shields.io/badge/Open5GS-0B1F33?style=flat-square\&logoColor=00C2FF)"/> \<img src="[https://img.shields.io/badge/UERANSIM-0B1F33?style=flat-square&logoColor=00C2FF](https://img.shields.io/badge/UERANSIM-0B1F33?style=flat-square\&logoColor=00C2FF)"/>
 
 \</div>
 
@@ -96,22 +85,13 @@ A 5G network intrusion detection project combining a simulated 5G environment wi
 
 **Project screenshots:**
 
-\<p align="center">
-&#x20; \<img src="screenshots/01-live-attack-detection.png" width="48%" alt="Live attack detection"/>
-&#x20; \<img src="screenshots/03-normal-traffic-monitoring.png" width="48%" alt="Normal traffic monitoring"/>
-\</p>
-\<p align="center">
-&#x20; \<img src="screenshots/02-live-capture-terminal.png" width="48%" alt="Live capture terminal"/>
-&#x20; \<img src="screenshots/04-detection-history.png" width="48%" alt="Detection history"/>
-\</p>
+\<p align="center">   \<img src="screenshots/01-live-attack-detection.png" width="48%" alt="Live attack detection"/>   \<img src="screenshots/03-normal-traffic-monitoring.png" width="48%" alt="Normal traffic monitoring"/> \</p> \<p align="center">   \<img src="screenshots/02-live-capture-terminal.png" width="48%" alt="Live capture terminal"/>   \<img src="screenshots/04-detection-history.png" width="48%" alt="Detection history"/> \</p>
 
 ---
 
 ### 02. Enterprise Network Analyzer
 
-\<a href="[https://github.com/TheRealBoubaker/NetworkAnalyzer](https://github.com/TheRealBoubaker/NetworkAnalyzer)">
-&#x20; \<img src="[https://img.shields.io/badge/VIEW_REPOSITORY-00C2FF?style=for-the-badge&logo=github&logoColor=07111F](https://img.shields.io/badge/VIEW_REPOSITORY-00C2FF?style=for-the-badge\&logo=github\&logoColor=07111F)"/>
-\</a>
+\<a href="[https://github.com/TheRealBoubaker/NetworkAnalyzer](https://github.com/TheRealBoubaker/NetworkAnalyzer)">   \<img src="[https://img.shields.io/badge/VIEW_REPOSITORY-00C2FF?style=for-the-badge&logo=github&logoColor=07111F](https://img.shields.io/badge/VIEW_REPOSITORY-00C2FF?style=for-the-badge\&logo=github\&logoColor=07111F)"/> \</a>
 
 A collaborative network-analysis project developed as part of an academic semester project.
 
