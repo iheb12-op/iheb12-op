@@ -1,111 +1,71 @@
-<!--
-  Profile README for iheb12-op
-  Assets live in ./assets (SVG, no external fonts, no JavaScript).
-  Items marked TODO need your real information before you publish.
--->
+<!-- Profile README for iheb12-op Assets live next to this file (SVG, no external fonts, no JavaScript). Items marked TODO need your real information before you publish. -->
 
-<div align="center">
+Iheb Abbes - Network and Cybersecurity Engineering Student
 
-<img src="./assets/banner.svg" alt="Iheb Abbes - Network and Cybersecurity Engineering Student" width="100%">
 
-<br>
 
-<a href="https://github.com/iheb12-op?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/Repositories-0B1533?style=flat-square&logo=github&logoColor=22D3EE&labelColor=0B1533&color=3B82F6"></a>
-<!-- TODO: add your real links, then remove the comment markers
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0B1533?style=flat-square&logo=linkedin&logoColor=22D3EE&labelColor=0B1533&color=3B82F6"></a>
-<a href="mailto:YOUR-EMAIL"><img alt="Email" src="https://img.shields.io/badge/Email-0B1533?style=flat-square&logo=gmail&logoColor=22D3EE&labelColor=0B1533&color=3B82F6"></a>
--->
+Repositories
 
-</div>
+<!-- TODO: add your real links, then remove the comment markers <a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0B1533?style=flat-square&logo=linkedin&logoColor=22D3EE&labelColor=0B1533&color=3B82F6"></a> <a href="mailto:YOUR-EMAIL"><img alt="Email" src="https://img.shields.io/badge/Email-0B1533?style=flat-square&logo=gmail&logoColor=22D3EE&labelColor=0B1533&color=3B82F6"></a> -->
 
-<img src="./assets/divider.svg" alt="" width="100%">
+./divider.svg
 
-## About
+About
 
-I am a second-year engineering student at **ENISo, the National Engineering School of Sousse (Tunisia)**, specializing in **Telecommunications and Embedded Systems**.
+I am a second-year engineering student at ENISo, the National Engineering School of Sousse (Tunisia), specializing in Telecommunications and Embedded Systems.
 
 My work sits where network architecture meets security: designing infrastructures, then monitoring and defending them. I learn by building, so most of what I know comes from hands-on labs and real technical projects, from enterprise network simulations to intrusion detection on 5G networks.
 
-My goal is to become a **Network and Cybersecurity Engineer** with strong practical experience and an international career.
+My goal is to become a Network and Cybersecurity Engineer with strong practical experience and an international career.
 
-<img src="./assets/divider.svg" alt="" width="100%">
+./divider.svg
 
-## Technical expertise
+Technical expertise
 
-<div align="center">
-  <img src="./assets/expertise.svg" alt="Technical expertise. Networking: TCP/IP, routing and switching, VLANs, OSPF, network architecture, EVE-NG. Cybersecurity: network security, IDS/IPS, Suricata, SOC fundamentals, security monitoring, incident detection. Infrastructure and DevOps: Docker, Linux, VMware, virtualization, infrastructure deployment. Programming: Python, C/C++, Bash, SQL. Telecommunications: 5G networks, mobile network architecture, Open5GS, UERANSIM." width="100%">
-</div>
+Technical expertise. Networking: TCP/IP, routing and switching, VLANs, OSPF, network architecture, EVE-NG. Cybersecurity: network security, IDS/IPS, Suricata, SOC fundamentals, security monitoring, incident detection. Infrastructure and DevOps: Docker, Linux, VMware, virtualization, infrastructure deployment. Programming: Python, C/C++, Bash, SQL. Telecommunications: 5G networks, mobile network architecture, Open5GS, UERANSIM.
 
-<img src="./assets/divider.svg" alt="" width="100%">
+./divider.svg
 
-## Featured projects
+Featured projects
+<!-- TODO: each link below opens a search filtered on your repositories. Replace it with the direct repository URL, for example: https://github.com/iheb12-op/<exact-repository-name> -->
 
-<!--
-  TODO: each link below opens a search filtered on your repositories.
-  Replace it with the direct repository URL, for example:
-  https://github.com/iheb12-op/<exact-repository-name>
--->
+5G-IDS: 5G intrusion detection with Open5GS, UERANSIM and machine learning
 
-<a href="https://github.com/iheb12-op?tab=repositories&q=5G">
-  <img src="./assets/card-5g-ids.svg" alt="5G-IDS: 5G intrusion detection with Open5GS, UERANSIM and machine learning" width="100%">
-</a>
+Enterprise SOC Lab: network security monitoring with EVE-NG, FortiGate and network devices
 
-<a href="https://github.com/iheb12-op?tab=repositories&q=SOC">
-  <img src="./assets/card-soc-lab.svg" alt="Enterprise SOC Lab: network security monitoring with EVE-NG, FortiGate and network devices" width="100%">
-</a>
+Network Analyzer: network analysis project
 
-<a href="https://github.com/iheb12-op?tab=repositories&q=analyzer">
-  <img src="./assets/card-network-analyzer.svg" alt="Network Analyzer: network analysis project" width="100%">
-</a>
+./divider.svg
 
-<img src="./assets/divider.svg" alt="" width="100%">
+GitHub analytics
 
-## GitHub analytics
+GitHub stats for iheb12-op Most used languages of iheb12-op
 
-<div align="center">
+Afficher l’image
 
-<a href="https://github.com/iheb12-op">
-<img alt="GitHub stats for iheb12-op" width="49%" src="https://github-readme-stats.vercel.app/api?username=iheb12-op&show_icons=true&hide_border=true&bg_color=0B1533&title_color=22D3EE&text_color=CBD5E1&icon_color=3B82F6&ring_color=8B5CF6&rank_icon=github">
-</a>
-<a href="https://github.com/iheb12-op?tab=repositories">
-<img alt="Most used languages of iheb12-op" width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=iheb12-op&layout=compact&langs_count=6&hide_border=true&bg_color=0B1533&title_color=22D3EE&text_color=CBD5E1">
-</a>
+Afficher l’image
 
-<img alt="GitHub contribution streak of iheb12-op" width="98%" src="https://streak-stats.demolab.com?user=iheb12-op&hide_border=true&background=0B1533&ring=3B82F6&fire=22D3EE&currStreakLabel=22D3EE&currStreakNum=F8FAFC&sideNums=F8FAFC&sideLabels=94A3B8&dates=94A3B8">
+<sub>Statistics are generated by third-party services and may take a moment to load. If a card is missing, my repositories show the same activity.</sub>
 
-<img alt="Contribution activity graph of iheb12-op" width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=iheb12-op&bg_color=0B1533&color=22D3EE&line=3B82F6&point=F8FAFC&area=true&area_color=3B82F6&hide_border=true&title_color=22D3EE">
+./divider.svg
 
-</div>
+Current focus
+Learning	Building
+Advanced networking	Network and security labs
+Network security	Security monitoring setups
+Cybersecurity monitoring	IDS/IPS experiments
+IDS/IPS technologies	Containerized infrastructure with Docker
+Cloud and DevOps fundamentals	Applications of AI to cybersecurity
+Professional goals
+Engineering internships in networking, cybersecurity or telecommunications.
+Network and cybersecurity projects with real-world constraints.
+International technical collaborations.
+Open-source contributions in security and networking tooling.
 
-<sub>Statistics are generated by third-party services and may take a moment to load. If a card is missing, my [repositories](https://github.com/iheb12-op?tab=repositories) show the same activity.</sub>
+./divider.svg
 
-<img src="./assets/divider.svg" alt="" width="100%">
+Contact
 
-## Current focus
+The best way to reach me is through GitHub: github.com/iheb12-op.
 
-| Learning | Building |
-|---|---|
-| Advanced networking | Network and security labs |
-| Network security | Security monitoring setups |
-| Cybersecurity monitoring | IDS/IPS experiments |
-| IDS/IPS technologies | Containerized infrastructure with Docker |
-| Cloud and DevOps fundamentals | Applications of AI to cybersecurity |
-
-## Professional goals
-
-- **Engineering internships** in networking, cybersecurity or telecommunications.
-- **Network and cybersecurity projects** with real-world constraints.
-- **International technical collaborations.**
-- **Open-source contributions** in security and networking tooling.
-
-<img src="./assets/divider.svg" alt="" width="100%">
-
-## Contact
-
-The best way to reach me is through GitHub: [github.com/iheb12-op](https://github.com/iheb12-op).
-
-<!-- TODO: add LinkedIn and a professional email here once you decide to make them public. -->
-
-<div align="center">
-<sub>Build. Learn. Break. Secure. Repeat.</sub>
-</div>
+<!-- TODO: add LinkedIn and a professional email here once you decide to make them public. --> <div align="center"> <sub>Build. Learn. Break. Secure. Repeat.</sub> </div>
