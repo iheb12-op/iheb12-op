@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-labelledby="t d">
+  <title id="t">Iheb Abbes - Network and Cybersecurity Engineering Student</title>
+  <desc id="d">Banner with a network topology graph and a typing animation.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#050A18"/><stop offset="1" stop-color="#0B1533"/></linearGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#F8FAFC"/><stop offset="1" stop-color="#BFDBFE"/></linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient>
+    <radialGradient id="glow" cx="0.78" cy="0.45" r="0.55"><stop offset="0" stop-color="#3B82F6" stop-opacity="0.22"/><stop offset="1" stop-color="#3B82F6" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1"/></pattern>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0"><stop offset="0.35" stop-color="#050A18" stop-opacity="0.9"/><stop offset="0.62" stop-color="#050A18" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect width="1200" height="400" rx="14" fill="url(#bg)"/>
+  <rect width="1200" height="400" rx="14" fill="url(#grid)"/>
+  <rect width="1200" height="400" rx="14" fill="url(#glow)"/>
+  <g>
+    <line x1="760" y1="90" x2="860" y2="60" stroke="#3B82F6" stroke-opacity="0.28" stroke-width="1.2"/>
+    <line x1="860" y1="60" x2="960" y2="110" stroke="#3B82F6" stroke-opacity="0.28" stroke-width="1.2"/>
+    <line x1="960" y1="110" x2="1060" y2="70" stroke="#3B82F6" stroke-opacity="0.28" stroke-width="1.2"/>
+    <line x1="1060" y1="70" x2="1130" y2="150" stroke="#3B82F6" stroke-opacity="0.28" stroke-width="1.2"/>
+    <line x1="760" y1="90" x2="800" y2="190" stroke="#3B82F6" stroke-opacity="0.28" stroke-width="1.2"/>
+    <line x1="860" y1="60" x2="900" y2="170" stroke="#3B82F6" stroke-opacity="0.28" stroke-width="1.2"/>
+    <line x1="960" y1="110" x2="900" y2="170" stroke="#3B82F6" stroke-opacity="0.28" stroke-width="1.2"/>
+    <line x1="960" y1="110" x2="1010" y2="200" stroke="#3B82F6" stroke-opacity="0.28" stroke-width="1.2"/>
+    <line x1="1060" y1="70" x2="1010" y2="200" stroke="#3B82F6" stroke-opacity="0.28" stroke-width="1.2"/>
+    <line x1="1130" y1="150" x2="1100" y2="250" stroke="#3B82F6" stroke-opacity="0.28" stroke-width="1.2"/>
+    <line x1="800" y1="190" x2="900" y2="170" stroke="#3B82F6" stroke-opacity="0.28" stroke-width="1.2"/>
+    <line x1="900" y1="170" x2="1010" y2="200" stroke="#3B82F6" stroke-opacity="0.28" stroke-width="1.2"/>
+    <line x1="1010" y1="200" x2="1100" y2="250" stroke="#3B82F6" stroke-opacity="0.28" stroke-width="1.2"/>
+    <line x1="800" y1="190" x2="770" y2="300" stroke="#3B82F6" stroke-opacity="0.28" stroke-width="1.2"/>
+    <line x1="900" y1="170" x2="870" y2="280" stroke="#3B82F6" stroke-opacity="0.28" stroke-width="1.2"/>
+    <line x1="1010" y1="200" x2="960" y2="320" stroke="#3B82F6" stroke-opacity="0.28" stroke-width="1.2"/>
+    <line x1="1100" y1="250" x2="1060" y2="330" stroke="#3B82F6" stroke-opacity="0.28" stroke-width="1.2"/>
+    <line x1="770" y1="300" x2="870" y2="280" stroke="#3B82F6" stroke-opacity="0.28" stroke-width="1.2"/>
+    <line x1="870" y1="280" x2="960" y2="320" stroke="#3B82F6" stroke-opacity="0.28" stroke-width="1.2"/>
+    <line x1="960" y1="320" x2="1060" y2="330" stroke="#3B82F6" stroke-opacity="0.28" stroke-width="1.2"/>
+    <line x1="1060" y1="330" x2="1140" y2="340" stroke="#3B82F6" stroke-opacity="0.28" stroke-width="1.2"/>
+    <line x1="1100" y1="250" x2="1140" y2="340" stroke="#3B82F6" stroke-opacity="0.28" stroke-width="1.2"/>
+    <line x1="1130" y1="150" x2="1010" y2="200" stroke="#3B82F6" stroke-opacity="0.28" stroke-width="1.2"/>
+    <circle r="2.6" fill="#22D3EE"><animate attributeName="cx" values="760;860" dur="3.2s" repeatCount="indefinite"/><animate attributeName="cy" values="90;60" dur="3.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="3.2s" repeatCount="indefinite"/></circle>
+    <circle r="2.6" fill="#22D3EE"><animate attributeName="cx" values="960;1010" dur="3.9000000000000004s" repeatCount="indefinite"/><animate attributeName="cy" values="110;200" dur="3.9000000000000004s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="3.9000000000000004s" repeatCount="indefinite"/></circle>
+    <circle r="2.6" fill="#22D3EE"><animate attributeName="cx" values="900;870" dur="4.6s" repeatCount="indefinite"/><animate attributeName="cy" values="170;280" dur="4.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="4.6s" repeatCount="indefinite"/></circle>
+    <circle r="2.6" fill="#22D3EE"><animate attributeName="cx" values="1100;1060" dur="5.3s" repeatCount="indefinite"/><animate attributeName="cy" values="250;330" dur="5.3s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="5.3s" repeatCount="indefinite"/></circle>
+    <circle r="2.6" fill="#22D3EE"><animate attributeName="cx" values="800;900" dur="6.0s" repeatCount="indefinite"/><animate attributeName="cy" values="190;170" dur="6.0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="6.0s" repeatCount="indefinite"/></circle>
+    <circle r="2.6" fill="#22D3EE"><animate attributeName="cx" values="960;1060" dur="6.7s" repeatCount="indefinite"/><animate attributeName="cy" values="320;330" dur="6.7s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="6.7s" repeatCount="indefinite"/></circle>
+    <circle cx="760" cy="90" r="9" fill="#3B82F6" fill-opacity="0.10"/>
+    <circle cx="760" cy="90" r="3.6" fill="#3B82F6"><animate attributeName="opacity" values="0.55;1;0.55" dur="3.0s" repeatCount="indefinite"/></circle>
+    <circle cx="860" cy="60" r="9" fill="#22D3EE" fill-opacity="0.10"/>
+    <circle cx="860" cy="60" r="3.6" fill="#22D3EE"><animate attributeName="opacity" values="0.55;1;0.55" dur="3.6s" repeatCount="indefinite"/></circle>
+    <circle cx="960" cy="110" r="9" fill="#8B5CF6" fill-opacity="0.10"/>
+    <circle cx="960" cy="110" r="3.6" fill="#8B5CF6"><animate attributeName="opacity" values="0.55;1;0.55" dur="4.2s" repeatCount="indefinite"/></circle>
+    <circle cx="1060" cy="70" r="9" fill="#3B82F6" fill-opacity="0.10"/>
+    <circle cx="1060" cy="70" r="3.6" fill="#3B82F6"><animate attributeName="opacity" values="0.55;1;0.55" dur="4.8s" repeatCount="indefinite"/></circle>
+    <circle cx="1130" cy="150" r="9" fill="#22D3EE" fill-opacity="0.10"/>
+    <circle cx="1130" cy="150" r="3.6" fill="#22D3EE"><animate attributeName="opacity" values="0.55;1;0.55" dur="3.0s" repeatCount="indefinite"/></circle>
+    <circle cx="800" cy="190" r="9" fill="#8B5CF6" fill-opacity="0.10"/>
+    <circle cx="800" cy="190" r="3.6" fill="#8B5CF6"><animate attributeName="opacity" values="0.55;1;0.55" dur="3.6s" repeatCount="indefinite"/></circle>
+    <circle cx="900" cy="170" r="9" fill="#3B82F6" fill-opacity="0.10"/>
+    <circle cx="900" cy="170" r="3.6" fill="#3B82F6"><animate attributeName="opacity" values="0.55;1;0.55" dur="4.2s" repeatCount="indefinite"/></circle>
+    <circle cx="1010" cy="200" r="9" fill="#22D3EE" fill-opacity="0.10"/>
+    <circle cx="1010" cy="200" r="3.6" fill="#22D3EE"><animate attributeName="opacity" values="0.55;1;0.55" dur="4.8s" repeatCount="indefinite"/></circle>
+    <circle cx="1100" cy="250" r="9" fill="#8B5CF6" fill-opacity="0.10"/>
+    <circle cx="1100" cy="250" r="3.6" fill="#8B5CF6"><animate attributeName="opacity" values="0.55;1;0.55" dur="3.0s" repeatCount="indefinite"/></circle>
+    <circle cx="770" cy="300" r="9" fill="#3B82F6" fill-opacity="0.10"/>
+    <circle cx="770" cy="300" r="3.6" fill="#3B82F6"><animate attributeName="opacity" values="0.55;1;0.55" dur="3.6s" repeatCount="indefinite"/></circle>
+    <circle cx="870" cy="280" r="9" fill="#22D3EE" fill-opacity="0.10"/>
+    <circle cx="870" cy="280" r="3.6" fill="#22D3EE"><animate attributeName="opacity" values="0.55;1;0.55" dur="4.2s" repeatCount="indefinite"/></circle>
+    <circle cx="960" cy="320" r="9" fill="#8B5CF6" fill-opacity="0.10"/>
+    <circle cx="960" cy="320" r="3.6" fill="#8B5CF6"><animate attributeName="opacity" values="0.55;1;0.55" dur="4.8s" repeatCount="indefinite"/></circle>
+    <circle cx="1060" cy="330" r="9" fill="#3B82F6" fill-opacity="0.10"/>
+    <circle cx="1060" cy="330" r="3.6" fill="#3B82F6"><animate attributeName="opacity" values="0.55;1;0.55" dur="3.0s" repeatCount="indefinite"/></circle>
+    <circle cx="1140" cy="340" r="9" fill="#22D3EE" fill-opacity="0.10"/>
+    <circle cx="1140" cy="340" r="3.6" fill="#22D3EE"><animate attributeName="opacity" values="0.55;1;0.55" dur="3.6s" repeatCount="indefinite"/></circle>
+  </g>
+  <rect width="1200" height="400" rx="14" fill="url(#fade)"/>
+  <!-- shield -->
+  <g transform="translate(985 205)" opacity="0.95">
+    <path d="M0 -78 L62 -52 V8 C62 50 30 74 0 88 C-30 74 -62 50 -62 8 V-52 Z" fill="#050A18" fill-opacity="0.78" stroke="#22D3EE" stroke-width="2.2"/>
+    <path d="M0 -62 L48 -42 V6 C48 38 24 57 0 69 C-24 57 -48 38 -48 6 V-42 Z" fill="none" stroke="#3B82F6" stroke-opacity="0.55" stroke-width="1.2"/>
+    <rect x="-17" y="-8" width="34" height="28" rx="4" fill="none" stroke="#F8FAFC" stroke-width="2.4"/>
+    <path d="M-10 -8 V-18 A10 10 0 0 1 10 -18 V-8" fill="none" stroke="#F8FAFC" stroke-width="2.4"/>
+    <circle cx="0" cy="5" r="3.2" fill="#22D3EE"/>
+    <animate attributeName="opacity" values="0.85;1;0.85" dur="5s" repeatCount="indefinite"/>
+  </g>
+  <!-- text -->
+  <rect x="56" y="88" width="4" height="178" rx="2" fill="url(#bar)"/>
+  <text x="84" y="112" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'DejaVu Sans Mono', monospace" font-size="14" letter-spacing="3" fill="#3B82F6">ENISo  /  TELECOM &amp; EMBEDDED SYSTEMS</text>
+  <text x="82" y="190" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="78" font-weight="700" letter-spacing="-1.5" fill="url(#name)">Iheb Abbes</text>
+  <text x="84" y="232" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="27" font-weight="500" fill="#22D3EE">Network &amp; Cybersecurity Engineering Student</text>
+  <text x="84" y="266" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#94A3B8">Sousse, Tunisia  -  Open to internships and international collaboration</text>
+  <g>
+    <text x="84" y="322" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'DejaVu Sans Mono', monospace" font-size="20" fill="#8B5CF6">$</text>
+    <clipPath id="tc0"><rect x="112" y="298" height="34" width="0">
+        <animate attributeName="width" values="0.0;288.0;288.0;0.0;0.0" keyTimes="0.0000;0.1000;0.2900;0.3333;1.0000" dur="12s" repeatCount="indefinite"/></rect></clipPath>
+      <text x="112" y="322" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'DejaVu Sans Mono', monospace" font-size="20" fill="#22D3EE" clip-path="url(#tc0)" xml:space="preserve">detect. analyze. secure.</text>
+      <g opacity="0"><animate attributeName="opacity" calcMode="discrete" values="1;0;0" keyTimes="0;0.3333;1" dur="12s" repeatCount="indefinite"/>
+      <rect y="304" width="10" height="22" fill="#22D3EE" x="112">
+        <animate attributeName="x" values="112.0;400.0;400.0;112.0;112.0" keyTimes="0.0000;0.1000;0.2900;0.3333;1.0000" dur="12s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="1;0.2;1" dur="1s" repeatCount="indefinite"/></rect></g>
+      <clipPath id="tc1"><rect x="112" y="298" height="34" width="0">
+        <animate attributeName="width" values="0.0;0.0;384.0;384.0;0.0;0.0" keyTimes="0.0000;0.3333;0.4333;0.6233;0.6666;1.0000" dur="12s" repeatCount="indefinite"/></rect></clipPath>
+      <text x="112" y="322" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'DejaVu Sans Mono', monospace" font-size="20" fill="#22D3EE" clip-path="url(#tc1)" xml:space="preserve">5G core security  |  IDS  |  SOC</text>
+      <g opacity="0"><animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.3333;0.6666;1" dur="12s" repeatCount="indefinite"/>
+      <rect y="304" width="10" height="22" fill="#22D3EE" x="112">
+        <animate attributeName="x" values="112.0;112.0;496.0;496.0;112.0;112.0" keyTimes="0.0000;0.3333;0.4333;0.6233;0.6666;1.0000" dur="12s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="1;0.2;1" dur="1s" repeatCount="indefinite"/></rect></g>
+      <clipPath id="tc2"><rect x="112" y="298" height="34" width="0">
+        <animate attributeName="width" values="0.0;0.0;312.0;312.0;0.0" keyTimes="0.0000;0.6667;0.7667;0.9567;1.0000" dur="12s" repeatCount="indefinite"/></rect></clipPath>
+      <text x="112" y="322" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'DejaVu Sans Mono', monospace" font-size="20" fill="#22D3EE" clip-path="url(#tc2)" xml:space="preserve">from packets to protection</text>
+      <g opacity="0"><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.6667;1" dur="12s" repeatCount="indefinite"/>
+      <rect y="304" width="10" height="22" fill="#22D3EE" x="112">
+        <animate attributeName="x" values="112.0;112.0;424.0;424.0;112.0" keyTimes="0.0000;0.6667;0.7667;0.9567;1.0000" dur="12s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="1;0.2;1" dur="1s" repeatCount="indefinite"/></rect></g>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="399" rx="14" fill="none" stroke="#3B82F6" stroke-opacity="0.25"/>
+</svg>
