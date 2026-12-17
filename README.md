@@ -1,71 +1,181 @@
-<!-- Profile README for iheb12-op Assets live next to this file (SVG, no external fonts, no JavaScript). Items marked TODO need your real information before you publish. -->
+&#x20;\<div align="center">
 
-Iheb Abbes - Network and Cybersecurity Engineering Student
+\<img src="[https://capsule-render.vercel.app/api?type=venom&height=220&color=0:07111F,50:102A43,100:00C2FF&text=IHEB%20ABBES&fontColor=FFFFFF&fontSize=55&fontAlignY=42&desc=NETWORK%20%7C%20CYBERSECURITY%20%7C%20TELECOMMUNICATIONS&descSize=14&descAlignY=62&animation=fadeIn](https://capsule-render.vercel.app/api?type=venom\&height=220\&color=0:07111F,50:102A43,100:00C2FF\&text=IHEB%20ABBES\&fontColor=FFFFFF\&fontSize=55\&fontAlignY=42\&desc=NETWORK%20%7C%20CYBERSECURITY%20%7C%20TELECOMMUNICATIONS\&descSize=14\&descAlignY=62\&animation=fadeIn)" width="100%" alt="Iheb Abbes profile banner"/>
 
+\<br/>
 
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=900&color=00C2FF&center=true&vCenter=true&width=700&lines=Telecommunications+%26+Embedded+Systems+Engineering+Student;Network+%26+Cybersecurity+Enthusiast;Building+Practical+Labs+%26+Security+Projects;Learning.+Building.+Securing](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=19\&duration=3000\&pause=900\&color=00C2FF\&center=true\&vCenter=true\&width=700\&lines=Telecommunications+%26+Embedded+Systems+Engineering+Student;Network+%26+Cybersecurity+Enthusiast;Building+Practical+Labs+%26+Security+Projects;Learning.+Building.+Securing)." alt="Typing introduction"/>
 
-Repositories
+\<br/>
 
-<!-- TODO: add your real links, then remove the comment markers <a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0B1533?style=flat-square&logo=linkedin&logoColor=22D3EE&labelColor=0B1533&color=3B82F6"></a> <a href="mailto:YOUR-EMAIL"><img alt="Email" src="https://img.shields.io/badge/Email-0B1533?style=flat-square&logo=gmail&logoColor=22D3EE&labelColor=0B1533&color=3B82F6"></a> -->
+\<a href="[https://www.linkedin.com/in/iheb-abbes-ab3245281/](https://www.linkedin.com/in/iheb-abbes-ab3245281/)">\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>\</a>
+\<a href="[https://github.com/iheb12-op](https://github.com/iheb12-op)">\<img src="[https://img.shields.io/badge/GitHub-Follow-161B22?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-161B22?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>\</a>
 
-./divider.svg
+\</div>
 
-About
+---
 
-I am a second-year engineering student at ENISo, the National Engineering School of Sousse (Tunisia), specializing in Telecommunications and Embedded Systems.
+## `01` — About Me
 
-My work sits where network architecture meets security: designing infrastructures, then monitoring and defending them. I learn by building, so most of what I know comes from hands-on labs and real technical projects, from enterprise network simulations to intrusion detection on 5G networks.
+```yaml
+name: Iheb Abbes
+location: Tunisia
+university: ENISo — National Engineering School of Sousse
+academic_level: 2nd Year Engineering Cycle
+specialization: Telecommunications & Embedded Systems
 
-My goal is to become a Network and Cybersecurity Engineer with strong practical experience and an international career.
+main_interests:
+  - Computer Networks
+  - Cybersecurity
+  - Network Security
+  - Intrusion Detection Systems
+  - DevOps & Cloud Technologies
+```
 
-./divider.svg
+I'm an engineering student passionate about **computer networks, cybersecurity, and telecommunications**.
 
-Technical expertise
+I enjoy exploring how networks operate, building practical technical environments, and developing security-oriented projects that combine networking, traffic analysis, and intelligent detection.
 
-Technical expertise. Networking: TCP/IP, routing and switching, VLANs, OSPF, network architecture, EVE-NG. Cybersecurity: network security, IDS/IPS, Suricata, SOC fundamentals, security monitoring, incident detection. Infrastructure and DevOps: Docker, Linux, VMware, virtualization, infrastructure deployment. Programming: Python, C/C++, Bash, SQL. Telecommunications: 5G networks, mobile network architecture, Open5GS, UERANSIM.
+My goal is to grow into a **Network & Cybersecurity Engineer**, while continuously strengthening my practical skills through hands-on labs and real-world projects.
 
-./divider.svg
+---
 
-Featured projects
-<!-- TODO: each link below opens a search filtered on your repositories. Replace it with the direct repository URL, for example: https://github.com/iheb12-op/<exact-repository-name> -->
+## `02` — Technical Interests & Tools
 
-5G-IDS: 5G intrusion detection with Open5GS, UERANSIM and machine learning
+\<div align="center">
 
-Enterprise SOC Lab: network security monitoring with EVE-NG, FortiGate and network devices
+### Networking & Infrastructure
 
-Network Analyzer: network analysis project
+\<img src="[https://img.shields.io/badge/Computer_Networks-0B1F33?style=flat-square&logo=cisco&logoColor=00C2FF](https://img.shields.io/badge/Computer_Networks-0B1F33?style=flat-square\&logo=cisco\&logoColor=00C2FF)"/>
+\<img src="[https://img.shields.io/badge/EVE--NG-0B1F33?style=flat-square&logoColor=00C2FF](https://img.shields.io/badge/EVE--NG-0B1F33?style=flat-square\&logoColor=00C2FF)"/>
+\<img src="[https://img.shields.io/badge/FortiGate-0B1F33?style=flat-square&logo=fortinet&logoColor=00C2FF](https://img.shields.io/badge/FortiGate-0B1F33?style=flat-square\&logo=fortinet\&logoColor=00C2FF)"/>
+\<img src="[https://img.shields.io/badge/Network_Security-0B1F33?style=flat-square&logo=wireshark&logoColor=00C2FF](https://img.shields.io/badge/Network_Security-0B1F33?style=flat-square\&logo=wireshark\&logoColor=00C2FF)"/>
 
-./divider.svg
+### Cybersecurity & Detection
 
-GitHub analytics
+\<img src="[https://img.shields.io/badge/IDS%20%2F%20NIDS-0B1F33?style=flat-square&logo=securityscorecard&logoColor=00C2FF](https://img.shields.io/badge/IDS%20%2F%20NIDS-0B1F33?style=flat-square\&logo=securityscorecard\&logoColor=00C2FF)"/>
+\<img src="[https://img.shields.io/badge/Suricata-0B1F33?style=flat-square&logoColor=00C2FF](https://img.shields.io/badge/Suricata-0B1F33?style=flat-square\&logoColor=00C2FF)"/>
+\<img src="[https://img.shields.io/badge/Traffic_Analysis-0B1F33?style=flat-square&logoColor=00C2FF](https://img.shields.io/badge/Traffic_Analysis-0B1F33?style=flat-square\&logoColor=00C2FF)"/>
+\<img src="[https://img.shields.io/badge/Security_Monitoring-0B1F33?style=flat-square&logoColor=00C2FF](https://img.shields.io/badge/Security_Monitoring-0B1F33?style=flat-square\&logoColor=00C2FF)"/>
 
-GitHub stats for iheb12-op Most used languages of iheb12-op
+### Systems & Development
 
-Afficher l’image
+\<img src="[https://img.shields.io/badge/Linux-0B1F33?style=flat-square&logo=linux&logoColor=FCC624](https://img.shields.io/badge/Linux-0B1F33?style=flat-square\&logo=linux\&logoColor=FCC624)"/>
+\<img src="[https://img.shields.io/badge/Docker-0B1F33?style=flat-square&logo=docker&logoColor=2496ED](https://img.shields.io/badge/Docker-0B1F33?style=flat-square\&logo=docker\&logoColor=2496ED)"/>
+\<img src="[https://img.shields.io/badge/Python-0B1F33?style=flat-square&logo=python&logoColor=3776AB](https://img.shields.io/badge/Python-0B1F33?style=flat-square\&logo=python\&logoColor=3776AB)"/>
+\<img src="[https://img.shields.io/badge/Git-0B1F33?style=flat-square&logo=git&logoColor=F05032](https://img.shields.io/badge/Git-0B1F33?style=flat-square\&logo=git\&logoColor=F05032)"/>
 
-Afficher l’image
+### Telecommunications
 
-<sub>Statistics are generated by third-party services and may take a moment to load. If a card is missing, my repositories show the same activity.</sub>
+\<img src="[https://img.shields.io/badge/5G_Networks-0B1F33?style=flat-square&logoColor=00C2FF](https://img.shields.io/badge/5G_Networks-0B1F33?style=flat-square\&logoColor=00C2FF)"/>
+\<img src="[https://img.shields.io/badge/Open5GS-0B1F33?style=flat-square&logoColor=00C2FF](https://img.shields.io/badge/Open5GS-0B1F33?style=flat-square\&logoColor=00C2FF)"/>
+\<img src="[https://img.shields.io/badge/UERANSIM-0B1F33?style=flat-square&logoColor=00C2FF](https://img.shields.io/badge/UERANSIM-0B1F33?style=flat-square\&logoColor=00C2FF)"/>
 
-./divider.svg
+\</div>
 
-Current focus
-Learning	Building
-Advanced networking	Network and security labs
-Network security	Security monitoring setups
-Cybersecurity monitoring	IDS/IPS experiments
-IDS/IPS technologies	Containerized infrastructure with Docker
-Cloud and DevOps fundamentals	Applications of AI to cybersecurity
-Professional goals
-Engineering internships in networking, cybersecurity or telecommunications.
-Network and cybersecurity projects with real-world constraints.
-International technical collaborations.
-Open-source contributions in security and networking tooling.
+---
 
-./divider.svg
+## `03` — Featured Projects
 
-Contact
+### 01. 5G-IDS — Intelligent Intrusion Detection for 5G Networks
 
-The best way to reach me is through GitHub: github.com/iheb12-op.
+\<a href="[https://github.com/iheb12-op/5g-ids](https://github.com/iheb12-op/5g-ids)">
+&#x20; \<img src="[https://img.shields.io/badge/VIEW_PROJECT-00C2FF?style=for-the-badge&logo=github&logoColor=07111F](https://img.shields.io/badge/VIEW_PROJECT-00C2FF?style=for-the-badge\&logo=github\&logoColor=07111F)"/>
+\</a>
 
-<!-- TODO: add LinkedIn and a professional email here once you decide to make them public. --> <div align="center"> <sub>Build. Learn. Break. Secure. Repeat.</sub> </div>
+A 5G network intrusion detection project combining a simulated 5G environment with machine-learning-based traffic analysis.
+
+**Core components:**
+
+- Open5GS 5G Core
+- UERANSIM simulated gNB and UE
+- Network traffic capture and feature extraction
+- Machine Learning experiments for anomaly detection
+- Traffic replay and live monitoring
+- Streamlit-based monitoring dashboard
+
+**Project screenshots:**
+
+\<p align="center">
+&#x20; \<img src="screenshots/01-live-attack-detection.png" width="48%" alt="Live attack detection"/>
+&#x20; \<img src="screenshots/03-normal-traffic-monitoring.png" width="48%" alt="Normal traffic monitoring"/>
+\</p>
+\<p align="center">
+&#x20; \<img src="screenshots/02-live-capture-terminal.png" width="48%" alt="Live capture terminal"/>
+&#x20; \<img src="screenshots/04-detection-history.png" width="48%" alt="Detection history"/>
+\</p>
+
+---
+
+### 02. Enterprise Network Analyzer
+
+\<a href="[https://github.com/TheRealBoubaker/NetworkAnalyzer](https://github.com/TheRealBoubaker/NetworkAnalyzer)">
+&#x20; \<img src="[https://img.shields.io/badge/VIEW_REPOSITORY-00C2FF?style=for-the-badge&logo=github&logoColor=07111F](https://img.shields.io/badge/VIEW_REPOSITORY-00C2FF?style=for-the-badge\&logo=github\&logoColor=07111F)"/>
+\</a>
+
+A collaborative network-analysis project developed as part of an academic semester project.
+
+**My contribution:** Module 2 — Packet Viewer.
+
+Work focused on packet visualization and analysis, including packet listing and filtering capabilities.
+
+---
+
+### 03. Enterprise SOC & Network Security Lab
+
+A hands-on network and security lab built around enterprise-style infrastructure and network segmentation.
+
+**Environment and topics:**
+
+- EVE-NG virtual network environment
+- FortiGate firewall configuration
+- Cisco switching and VLAN segmentation
+- Users, Servers, and Attacker network zones
+- Network supervision and security monitoring concepts
+
+*Lab documentation and repository link will be added when the project repository is published.*
+
+---
+
+## `04` — Currently Exploring
+
+```text
+01 / Advanced Network Engineering
+02 / Firewall Policies, Routing & VPN
+03 / SOC Operations & Security Monitoring
+04 / Intrusion Detection & Prevention
+05 / Docker, Linux & DevOps Fundamentals
+06 / AI-assisted Network Security
+```
+
+---
+
+## `05` — GitHub Analytics
+
+\<div align="center">
+
+\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=iheb12-op&show_icons=true&hide_border=true&bg_color=07111F&title_color=00C2FF&icon_color=00C2FF&text_color=E6EDF3&rank_icon=github](https://github-readme-stats.vercel.app/api?username=iheb12-op\&show_icons=true\&hide_border=true\&bg_color=07111F\&title_color=00C2FF\&icon_color=00C2FF\&text_color=E6EDF3\&rank_icon=github)" alt="GitHub statistics"/>
+
+\<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=iheb12-op&layout=compact&hide_border=true&bg_color=07111F&title_color=00C2FF&text_color=E6EDF3](https://github-readme-stats.vercel.app/api/top-langs/?username=iheb12-op\&layout=compact\&hide_border=true\&bg_color=07111F\&title_color=00C2FF\&text_color=E6EDF3)" alt="Most used languages"/>
+
+\<img src="[https://streak-stats.demolab.com?user=iheb12-op&hide_border=true&background=07111F&ring=00C2FF&fire=00C2FF&currStreakLabel=E6EDF3&sideLabels=E6EDF3&dates=8B949E](https://streak-stats.demolab.com?user=iheb12-op\&hide_border=true\&background=07111F\&ring=00C2FF\&fire=00C2FF\&currStreakLabel=E6EDF3\&sideLabels=E6EDF3\&dates=8B949E)" alt="GitHub contribution streak"/>
+
+\</div>
+
+---
+
+## `06` — Let's Connect
+
+I'm open to connecting with engineers, cybersecurity enthusiasts, researchers, and developers who enjoy building practical technology projects.
+
+\<div align="center">
+
+\<a href="[https://www.linkedin.com/in/iheb-abbes-ab3245281/](https://www.linkedin.com/in/iheb-abbes-ab3245281/)">   \<img src="[https://img.shields.io/badge/LinkedIn-Iheb_Abbes-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Iheb_Abbes-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a> \<a href="[https://github.com/iheb12-op](https://github.com/iheb12-op)">   \<img src="[https://img.shields.io/badge/GitHub-iheb12--op-161B22?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-iheb12--op-161B22?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
+
+\<br/>\<br/>
+
+**Building secure networks. Exploring new technologies. Creating with purpose.**
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:00C2FF,100:07111F&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:00C2FF,100:07111F\&height=100\&section=footer)" width="100%" alt="Footer"/>
+
+\</div>
